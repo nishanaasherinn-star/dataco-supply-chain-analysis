@@ -68,10 +68,9 @@ The main dataset contains 24,840 order records.
 ## 📁 Project Files
 - `DataCo_Supply_Chain_Analysis.xlsx` – Excel project workbook.
 - `README.md` – Project documentation.
-  ## 📸 Dashboard Preview
+ ## 📸 Dashboard Preview
 
 ![DataCo Supply Chain Dashboard](./Dataco_supply_chain_analysis_dashboard.png)
-
 ## 👩‍💻 Author
 **Nishana Sherin**
 
